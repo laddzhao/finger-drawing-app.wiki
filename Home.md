@@ -255,13 +255,3 @@ function convertCoordinates(landmark, mirrorEnabled) {
 ---
 
 *最后更新: {{当前日期}}*
-
----
-
-**使用方法**：
-1. 在您的 GitHub 仓库中启用 Wiki 功能
-2. 创建以上各个页面（Home、User-Guide、Development、Troubleshooting、Changelog、Contributing、License）
-3. 将对应内容复制到每个页面中
-4. 替换 `[您的用户名]` 为实际的 GitHub 用户名
-
-这个 Wiki 提供了完整的项目文档，包括用户指南、开发文档和贡献指南，能够帮助用户更好地理解和使用您的指尖签名板项目。
