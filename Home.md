@@ -254,4 +254,4 @@ function convertCoordinates(landmark, mirrorEnabled) {
 
 ---
 
-*最后更新: {{当前日期}}*
+*最后更新: 2025.11.29*
